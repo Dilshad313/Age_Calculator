@@ -3,17 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Age Calculator</title>
     <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-   
-    <h1>Helloo</h1>
-
-    <div>
-        <input type="text" id="dob" placeholder="Enter your date of birth">
-        <button onclick="calculateAge()">Calculate Age</button>
-        <p id="result"></p>
+    <div class="container">
+        <h1>Age Calculator</h1>
+        <div class="input-group">
+            <label for="dob">Enter your date of birth:</label>
+            <input type="date" id="dob" placeholder="YYYY-MM-DD" required><br><br>
+            <button onclick="calculateAge()" id="calculateBtn">Calculate Age</button>
+        </div>
+        <p id="result" class="result"></p>
+        <p id="error" class="error"></p>
     </div>
     <script src="./script.js"></script>
 </body>
